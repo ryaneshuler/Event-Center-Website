@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KFF - Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+  <nav class="nav-bar">
+    <h1><a href="./index.html">Konstantine Film Festival</a></h1>
+    <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+    <div id="menu" class="menu">
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./events.html">Schedule</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero-container">
+    <h1>THE INDEPENDENT <br>FILMMAKERS FESTIVAL</h1>
+    <img alt="Filmmakers and audience members sitting in a theater at the festival" src="/Assignments/Event Center Website/Media/Images/hero-01.jpg">
+  </header>
+
+  <main class="home-main">
+
+    <section class="indie-first section-container">
+      <div class="text-container">
+        <h2 class="section-title">Independent <span>&nbsp;First</span></h2>
+        <p>We believe that some of the best works are derived from the ground up, and we place priority on aspiring artists.</p>
+      </div>
+      <div class="image-container">
+        <img alt="Filmmakers shooting on a set" src="/Assignments/Event Center Website/Media/Images/home-indiefirst-01.jpg">
+      </div>
+    </section>
+
+    <section class="genres section-container">
+      <div class="image-container">
+        <img class="genres-img" alt="Icons of different genres in movies" src="/Assignments/Event Center Website/Media/Images/home-genres-01.jpg">
+      </div>
+      <div class="text-container">
+        <h2 class="section-title">All Genres <span>&nbsp;Welcome</span></h2>
+        <p>We pride in showcasing a variety of genres at our festival, including:</p>
+        <ul>
+          <li>Drama</li>
+          <li>Comedy</li>
+          <li>Dance</li>
+          <li>Action & Adventure</li>
+          <li>Horror</li>
+          <li>Sci-Fi</li>
+          <li>Documentary</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="how-to-submit section-container">
+      <div class="text-container">
+        <h2 class="section-title">How to <span>&nbsp;Submit</span></h2>
+        <ol class="steps-to-submit">
+          <li>Create your film profile with the following materials:</li>
+          <li>Film, trailer, synopsis, poster, production information, and bios.</li>
+          <li>Tell us a little about why this film is important to you.</li>
+          <li>Submit your project!</li>
+        </ol>
+      </div>
+      <div alt="Clipart of someone passing off a letter in the mail" class="image-submit-container image-container">
+        <img src="/Assignments/Event Center Website/Media/Images/home-submit-01.png">
+      </div>
+    </section>
+
+    <section class="contact-us section-container">
+      <div class="image-contact-container image-container">
+        <img alt="A gif of an envelope with a letter that says 'Contact Us' and moves back and forth" src="/Assignments/Event Center Website/Media/Images/home-contact-01.gif">
+      </div>
+      <div class="text-container">
+        <h2 class="section-title">Contact the <span>&nbsp;Festival</span></h2>
+        <p>Questions about programming, press, or submitting your film to us? <a href="./contact.html">Send us a message!</a></p>  
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("menu");
+      menu.classList.toggle("active");
+    }
+   </script>
+
+  <footer>
+    <a class="copyright" href="#">Konstantine Film Festival &copy; 2026</a>
+    <div class="social-links">
+      <a href="#"><img alt="Instagram logo" src="./Media/Social Media/Instagram.png"></a>
+      <a href="#"><img alt="Vimeo logo" src="./Media/Social Media/vimeo-02.png"></a>
+      <a href="#"><img alt="Facebook logo" src="./Media/Social Media/facebook.png"></a>
+    </div>
+  </footer>
+
+</body>
+</html>

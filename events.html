@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KFF - Schedule</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+  
+  <nav class="nav-bar">
+    <h1><a href="./index.html">Konstantine Film Festival</a></h1>
+    <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+    <div id="menu" class="menu">
+      <ul>
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./about.html">About</a></li>
+      <li><a href="./events.html">Schedule</a></li>
+      <li><a href="./contact.html">Contact</a></li>
+    </ul>
+    </div>
+  </nav>
+
+  <main>
+    <table>
+      <caption>Film Program Schedule</caption> <!-- Describes table for accessibility -->
+      <thead>
+        <tr>
+          <th scope="col">Block</th> <!-- Use scope to help screen readers -->
+          <th class="th-time" scope="col">Time</th>
+          <th class="th-genre" scope="col">Genre</th>
+          <th class="th-films" scope="col">Films</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <tr class="block-1">
+          <td>Block 1</td>
+          <td class="time">12-2pm</td>
+          <td class="genre">Drama</td>
+          <td class="films">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, voluptatum.</td>
+        </tr>
+        <tr class="block-2">
+          <td>Block 2</td>
+          <td class="time">2-4pm</td>
+          <td class="genre">Comedy</td>
+          <td class="films">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, voluptatum.</td>
+        </tr>
+        <tr class="block-3">
+          <td>Block 3</td>
+          <td class="time">4-6pm</td>
+          <td class="genre">Dance</td>
+          <td class="films">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, voluptatum.</td>
+        </tr>
+        <tr class="block-4">
+          <td>Block 4</td>
+          <td class="time">6-8pm</td>
+          <td class="genre">Sci-Fi</td>
+          <td class="films">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, voluptatum.</td>
+        </tr>
+        <tr class="block-5">
+          <td>Block 5</td>
+          <td class="time">8-10pm</td>
+          <td class="genre">Horror</td>
+          <td class="films">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, voluptatum.</td>
+        </tr>
+
+      </tbody>
+      <tfoot>
+        <tr>
+          <td>All blocks include a 15-20 minute Q&A with the filmmakers.</td>
+        </tr>
+      </tfoot>
+    </table>
+  </main>
+
+  <footer>
+    <a class="copyright" href="#">Konstantine Film Festival &copy; 2026</a>
+    <div class="social-links">
+      <a href="#"><img alt="Instagram logo" src="./Media/Social Media/Instagram.png"></a>
+      <a href="#"><img alt="Vimeo logo" src="./Media/Social Media/vimeo-02.png"></a>
+      <a href="#"><img alt="Facebook logo" src="./Media/Social Media/facebook.png"></a>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("menu");
+      menu.classList.toggle("active");
+    }
+   </script>
+
+</body>
+</html>

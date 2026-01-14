@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KFF - About</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+  <nav class="nav-bar">
+    <h1><a href="./index.html">Konstantine Film Festival</a></h1>
+    <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+    <div id="menu" class="menu">
+      <ul>
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./about.html">About</a></li>
+      <li><a href="./events.html">Schedule</a></li>
+      <li><a href="./contact.html">Contact</a></li>
+    </ul>
+    </div>
+  </nav>
+
+  <main class="about-main">
+   
+    <h1>About Konstantine Film Festival</h1>
+
+    <div class="about-container">
+      <div class="about-photo-container">
+        <img alt="Founders Ryan Shuler and Ari Veach at a film festival together" src="./Media/Images/about-photo-01.webp">
+      </div>
+      <p class="about-text">Ryan Shuler and Ari Veach wanted to start a film festival that put filmmakers first and give a voice to creative people from all kinds of backgrounds. Being independent filmmakers themselves, they understand the importance of giving a platform to filmmakers of all walks of life, and they are passionate about exhibiting the works of many different creative minds. To learn more about Ryan and Ari, visit their production company website, <a target="_blank" href="https://www.konstantineproductions.com/">Konstantine Productions.</a></p>
+    </div>
+
+    <h2 id="testimonial-header">Testimonials</h2>
+
+    <article class="testimonial">
+      <h3>The New York Times</h3>
+      <p>"This is single-handedly the best film festival out there. Just trust us."</p>
+    </article>
+
+    <article class="testimonial">
+      <h3>The Guardian</h3>
+      <p>"This film festival will blow your mind AND your socks."</p>
+    </article>
+
+    <article class="testimonial">
+      <h3>Wall Street Journal</h3>
+      <p>"We have no business commenting on film festivals, but this film festival is SO GOOD we had to chime in."</p>
+    </article>
+
+  </main>
+
+  <footer>
+    <a class="copyright" href="#">Konstantine Film Festival &copy; 2026</a>
+    <div class="social-links">
+      <a href="#"><img alt="Instagram logo" src="./Media/Social Media/Instagram.png"></a>
+      <a href="#"><img alt="Vimeo logo" src="./Media/Social Media/vimeo-02.png"></a>
+      <a href="#"><img alt="Facebook logo" src="./Media/Social Media/facebook.png"></a>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("menu");
+      menu.classList.toggle("active");
+    }
+   </script>
+  
+</body>
+</html>

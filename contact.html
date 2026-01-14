@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KFF - Contact Us</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+  <nav class="nav-bar">
+    <h1><a href="./index.html">Konstantine Film Festival</a></h1>
+    <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+    <div id="menu" class="menu">
+      <ul>
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./about.html">About</a></li>
+      <li><a href="./events.html">Schedule</a></li>
+      <li><a href="./contact.html">Contact</a></li>
+    </ul>
+    </div>
+  </nav>
+  
+  <main class="contact-main">
+
+    <h1>Contact Us</h1>
+    <div class="contact-photo-container">
+      <img alt="Ari Veach, Ryan Shuler, and other filmmakers together at a film festival" src="./Media/Images/contact-photo-01.jpg">
+    </div>
+    <div class="contact-form">
+      <h2>Drop us a line below!</h2>
+      <input type="text" placeholder="Name">
+      <input type="email" placeholder="Email">
+      <input type="text" placeholder="Film Name">
+      <textarea name="Message" cols="50" rows="10" placeholder="Write us a message" id="contact-textarea"></textarea>
+      <button>Submit</button>
+    </div>
+
+  </main>
+
+  <footer>
+    <a class="copyright" href="#">Konstantine Film Festival &copy; 2026</a>
+    <div class="social-links">
+      <a href="#"><img alt="Instagram logo" src="./Media/Social Media/Instagram.png"></a>
+      <a href="#"><img alt="Vimeo logo" src="./Media/Social Media/vimeo-02.png"></a>
+      <a href="#"><img alt="Facebook logo" src="./Media/Social Media/facebook.png"></a>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("menu");
+      menu.classList.toggle("active");
+    }
+   </script>
+  
+</body>
+</html>
